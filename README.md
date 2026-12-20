@@ -14,7 +14,7 @@ Each video is judged by TypeSafe Jev through your own API key. No backend, no ac
   <img alt="Chrome 120+" src="https://img.shields.io/badge/Chrome-120%2B-4285F4?style=flat-square&logo=googlechrome&logoColor=white">
   <img alt="Manifest V3" src="https://img.shields.io/badge/Manifest-V3-0d7556?style=flat-square">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"></a>
+  <a href="LICENSE"><img alt="MITNC-1.0 license" src="https://img.shields.io/badge/license-MITNC--1.0-red?style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -208,4 +208,4 @@ tests/  e2e/      vitest unit tests; Playwright against a YouTube fixture
 
 ## License
 
-[MIT](LICENSE). The bundled JetBrains Mono font stays under the SIL OFL (see `static/fonts/OFL.txt`).
+[MITNC-1.0](LICENSE). The bundled JetBrains Mono font stays under the SIL OFL (see `static/fonts/OFL.txt`).

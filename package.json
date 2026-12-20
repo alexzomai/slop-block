@@ -2,7 +2,7 @@
   "name": "slop-block",
   "version": "0.2.1",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Chrome MV3 extension: filters YouTube videos by smart tags",
   "type": "module",
   "scripts": {
